@@ -1,0 +1,61 @@
+header {
+    position: fixed;
+    top: 0;
+    left: 15%;
+    right: 0;
+    box-sizing: border-box;
+    background-color: lightblue;
+    border-right: 3px solid black;
+	border-bottom: 3px solid black;
+	border-top: 3px solid black;
+    font-size: 1.5vw;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+header button {
+  width: 300px;
+  height: 75px;
+}
+
+#container {
+    margin-left: 15%;
+    padding-top: 120px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+footer {
+	margin-left: 15%;
+	padding-left: 40px;
+}
+
+#thanks {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background-color: lightblue;
+	padding: 10px;
+	border: 3px solid black;
+	font-size: 1.5vw;
+}
+
+#jumpMenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+	box-sizing: border-box;
+	background-color: lightblue;
+	border: 3px solid black;
+	height: 100%;
+	width: 15%;
+	font-size: 1.5vw;
+}
+
